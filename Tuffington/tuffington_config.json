@@ -1,0 +1,87 @@
+{
+  "db_path": "tuffington.db",
+  "daily_budget": 50.0,
+  "openai_api_key": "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",
+  "user_agent": "Tuffington/1.0 Contact Intelligence",
+  "rate_limits": {
+    "default": 60,
+    "edu": 30,
+    "mit.edu": 20,
+    "stanford.edu": 20,
+    "berkeley.edu": 20,
+    "cmu.edu": 20,
+    "google.com": 10,
+    "openai.com": 10,
+    "nvidia.com": 15,
+    "microsoft.com": 15
+  },
+  "target_domains": {
+    "universities": [
+      "mit.edu", "stanford.edu", "berkeley.edu", "cmu.edu", "harvard.edu",
+      "caltech.edu", "princeton.edu", "yale.edu", "columbia.edu", "cornell.edu",
+      "upenn.edu", "chicago.edu", "northwestern.edu", "duke.edu", "johns-hopkins.edu"
+    ],
+    "companies": [
+      "google.com", "openai.com", "microsoft.com", "nvidia.com", "meta.com",
+      "amazon.com", "apple.com", "deepmind.com", "anthropic.com",
+      "goldmansachs.com", "jpmorganchase.com", "morganstanley.com",
+      "citadel.com", "twosigma.com", "bridgewater.com", "blackrock.com"
+    ],
+    "conferences": [
+      "informs.org", "neurips.cc", "icml.cc", "iclr.cc", "aaai.org",
+      "kdd.org", "sigmod.org", "vldb.org"
+    ]
+  },
+  "extraction_patterns": {
+    "email_obfuscation": {
+      "[at]": "@",
+      "[dot]": ".",
+      " at ": "@",
+      " dot ": ".",
+      "(at)": "@",
+      "(dot)": "."
+    },
+    "title_keywords": {
+      "professor": ["Professor", "Prof.", "Associate Professor", "Assistant Professor"],
+      "researcher": ["Research Scientist", "Principal Scientist", "Senior Scientist"],
+      "student": ["PhD Student", "Graduate Student", "Postdoc", "Post-doc"],
+      "executive": ["CEO", "CTO", "VP", "Director", "President", "Founder"],
+      "finance": ["Analyst", "Quant", "Portfolio Manager", "Trader", "Risk Manager"]
+    },
+    "department_keywords": {
+      "cs": ["Computer Science", "CS", "Computing", "Informatics"],
+      "stats": ["Statistics", "Biostatistics", "Statistical Science"],
+      "ie": ["Industrial Engineering", "Operations Research", "IE", "OR"],
+      "finance": ["Finance", "Financial Engineering", "Economics"],
+      "ml": ["Machine Learning", "AI", "Artificial Intelligence", "Data Science"]
+    }
+  },
+  "classification_rules": {
+    "high_value_affiliations": [
+      "OpenAI", "Google", "DeepMind", "Microsoft Research", "NVIDIA",
+      "Goldman Sachs", "Morgan Stanley", "Citadel", "Two Sigma", "Bridgewater",
+      "BlackRock", "Renaissance Technologies", "D.E. Shaw", "Jump Trading"
+    ],
+    "relevance_keywords": {
+      "quant": ["quantitative", "quant", "algorithmic trading", "systematic"],
+      "ml": ["machine learning", "deep learning", "neural networks", "AI"],
+      "finance": ["finance", "trading", "portfolio", "risk management"],
+      "optimization": ["optimization", "operations research", "mathematical programming"]
+    }
+  },
+  "quality_thresholds": {
+    "min_confidence": 80,
+    "min_relevance_score": 70,
+    "max_snippet_length": 1200,
+    "min_name_length": 2,
+    "max_name_length": 50
+  },
+  "crawl_settings": {
+    "max_depth": 3,
+    "timeout": 30,
+    "retry_attempts": 3,
+    "respect_robots_txt": true,
+    "follow_redirects": true,
+    "max_page_size": "10MB"
+  }
+} 

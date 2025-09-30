@@ -1,0 +1,5 @@
+FirmName,ContactName,Email,City,State,Website,Notes,Status,DraftedAt,SentAt,FollowUpDueAt,LastEventAt,Attempts,MessageId,LastError
+"PEAK PLANNING GROUP, LLC",John Smith,john@peakplanning.com,Denver,CO,http://www.peakplan.com/,"Specializes in retirement planning",PENDING,,,,,0,,
+"MCGLONE SUTTNER WEALTH MANAGEMENT, INC.",Sarah Johnson,sarah@mcglonesuttner.com,Appleton,WI,https://www.mcglonesuttner.com,"Focus on comprehensive wealth management",PENDING,,,,,0,,
+MISSIONOG,Mike Davis,contact@missionog.com,Philadelphia,PA,http://www.missionog.com,"Investment advisory services",PENDING,,,,,0,,
+"WEALTH MANAGEMENT GROUP AG",,info@wmg-ag.ch,Zurich,,,"International wealth management",PENDING,,,,,0,, 

@@ -1,0 +1,29 @@
+{
+  "sender_name": "Your Full Name",
+  "sender_title": "Graduate Student | Business Research",
+  "sender_address": "Your University Name\nDepartment of Business\n123 University Ave\nCity, State 12345",
+  "sender_email": "your.name@university.edu",
+  "daily_limit": 40,
+  "batch_size": 5,
+  "smtp_server": "smtp.office365.com",
+  "smtp_port": 587,
+  "use_graph_api": false,
+  "graph_api": {
+    "client_id": "your-client-id",
+    "client_secret": "your-client-secret",
+    "tenant_id": "your-tenant-id",
+    "scopes": ["https://graph.microsoft.com/Mail.Send", "https://graph.microsoft.com/Mail.ReadWrite"]
+  },
+  "email_template": {
+    "subject_template": "Partnership Opportunity - {firm_name}",
+    "signature": "\nBest regards,\n{sender_name}\n{sender_title}\n{sender_email}"
+  },
+  "throttling": {
+    "min_delay_seconds": 30,
+    "max_delay_seconds": 90,
+    "batch_delay_min": 300,
+    "batch_delay_max": 600,
+    "max_bounce_rate": 0.05,
+    "bounce_rate_window": 50
+  }
+} 

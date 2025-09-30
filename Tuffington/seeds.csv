@@ -1,0 +1,23 @@
+url,category,priority,notes
+https://www.mit.edu/people/,university,high,MIT faculty directory
+https://cs.stanford.edu/people/faculty,university,high,Stanford CS faculty
+https://www.berkeley.edu/faculty/,university,high,UC Berkeley faculty
+https://www.cmu.edu/directory/,university,high,CMU directory
+https://ieor.columbia.edu/faculty,university,high,Columbia IEOR faculty
+https://orie.cornell.edu/people/faculty,university,medium,Cornell OR faculty
+https://www.princeton.edu/meet/faculty-staff,university,medium,Princeton faculty
+https://statistics.harvard.edu/people,university,high,Harvard Statistics
+https://www.gsb.stanford.edu/faculty-research/faculty,university,high,Stanford GSB faculty
+https://mitsloan.mit.edu/faculty-and-research/faculty-directory,university,high,MIT Sloan faculty
+https://research.google/people/,industry,high,Google Research team
+https://openai.com/research/,industry,high,OpenAI researchers
+https://www.microsoft.com/en-us/research/people/,industry,high,Microsoft Research
+https://www.nvidia.com/en-us/research/,industry,high,NVIDIA Research
+https://ai.meta.com/people/,industry,high,Meta AI team
+https://deepmind.com/about/,industry,high,DeepMind team
+https://www.goldmansachs.com/our-firm/leadership/,industry,medium,Goldman Sachs leadership
+https://www.citadel.com/leadership/,industry,medium,Citadel leadership
+https://www.twosigma.com/about/leadership/,industry,medium,Two Sigma leadership
+https://neurips.cc/Conferences/2024/ProgramCommittee,conference,medium,NeurIPS 2024 committee
+https://icml.cc/Conferences/2024/Organizers,conference,medium,ICML 2024 organizers
+https://www.informs.org/Explore/History-of-O.R.-Excellence/Chronological-List-of-Winners,conference,low,INFORMS award winners 
