@@ -1,0 +1,32 @@
+# API Keys and Credentials
+gsearch_keys.json
+key_usage_state.json
+.env
+tuffington_config.json
+
+# Cache
+cache/
+*.cache
+
+# Logs
+*.log
+tuffington_run_*.log
+
+# Output
+email_drafts/
+ria_processed.csv
+*_test.csv
+test_*.csv
+enhanced_*.csv
+clean_*.csv
+final_*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# System
+.DS_Store
+Thumbs.db 

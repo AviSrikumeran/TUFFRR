@@ -1,7 +1,7 @@
 {
   "db_path": "tuffington.db",
   "daily_budget": 50.0,
-  "openai_api_key": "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",
+  "openai_api_key": "YOUR_OPENAI_API_KEY_HERE",
   "user_agent": "Tuffington/1.0 Contact Intelligence",
   "rate_limits": {
     "default": 60,
